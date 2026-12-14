@@ -1,0 +1,9 @@
+Natural voice: Kokoro-82M v1.0 by hexgrad, Apache License 2.0 (see Apache-2.0.txt).
+- model: kokoro/model.onnx = model_quantized.onnx from the onnx-community Kokoro-82M-v1.0-ONNX export,
+  sha256 fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478.
+  Taken from npm packages "expo-kokoro" 1.1.9 and "kokoro-q8-shards" 1.0.0 (both byte-identical).
+- voices (kokoro/voices/*.bin): hf_alpha, hm_omega, af_heart, am_michael, ef_dora, em_alex, ff_siwis,
+  Kokoro voice style files, from npm "expo-kokoro" 1.1.9.
+- vocab.txt: the model's phoneme symbol table (from the same package's tokenizer.json).
+Phonemes are made with eSpeak NG (GPL-3.0-or-later, see espeak-ng-copyright.txt), which runs as a
+separate program; the symbol mapping follows misaki (MIT) by hexgrad.

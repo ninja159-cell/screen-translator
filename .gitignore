@@ -1,0 +1,14 @@
+# Build output
+build/
+out/
+*.apk
+*.dex
+
+# Signing keys and local secrets: never commit these
+*.keystore
+*.jks
+keystore.properties
+local.properties
+*.pem
+*.p12
+.env

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#8B7FFF</color>
+    <color name="brand_dark">#6A5CF5</color>
+    <color name="brand_2">#B88CFF</color>
+    <color name="brand_soft">#2B2750</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="surface">#1E1D2B</color>
+    <color name="surface_2">#272637</color>
+    <color name="background">#13121C</color>
+    <color name="text_1">#F2F1FA</color>
+    <color name="text_2">#A9A7BE</color>
+    <color name="outline">#34334A</color>
+    <color name="success">#4ADE80</color>
+    <color name="success_soft">#14321F</color>
+    <color name="danger">#FF6B70</color>
+    <color name="danger_soft">#3A1D22</color>
+    <color name="pill_bg">#F02A2940</color>
+</resources>

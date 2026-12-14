@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्क्रीन अनुवादक</string>
+    <string name="tagline">स्क्रीन पर लिखा कुछ भी, अपनी भाषा में सुनें</string>
+    <string name="choose_lang">किस भाषा में सुनना है?</string>
+    <string name="permissions">ज़रूरी अनुमति</string>
+    <string name="perm_a11y">स्क्रीन पढ़ने की अनुमति</string>
+    <string name="perm_a11y_desc">Accessibility में "स्क्रीन अनुवादक" चालू करें</string>
+    <string name="allow">चालू करें</string>
+    <string name="allowed">चालू है</string>
+    <string name="restricted_help">Android 13 या नया फ़ोन: अगर Accessibility में यह ऐप धुंधला दिखे, तो ऐप की जानकारी खोलें, ऊपर ⋮ दबाएँ और "Allow restricted settings" चुनें। फिर दोबारा चालू करें।</string>
+    <string name="open_app_info">ऐप की जानकारी खोलें</string>
+    <string name="start">शुरू करें</string>
+    <string name="stop">बंद करें</string>
+    <string name="running">चालू है · किनारे वाले गोले पर टैप करें</string>
+    <string name="not_running">बंद है</string>
+    <string name="how_title">कैसे इस्तेमाल करें</string>
+    <string name="how_1">"शुरू करें" दबाएँ। पहली बार Accessibility में "स्क्रीन अनुवादक" चालू करें।</string>
+    <string name="how_2">फ़ोन आम तरह चलाएँ: मैसेज, मेल या कोई भी पेज खोलें। किनारे पर एक गोला दिखेगा।</string>
+    <string name="how_3">गोले पर टैप करें और "बोलो" दबाएँ। स्क्रीन पर जो लिखा है, वह आपकी भाषा में बोलकर सुनाया जाएगा। अंग्रेज़ी से हिंदी के लिए इंटरनेट नहीं चाहिए।</string>
+    <string name="how_4">गोले को उँगली से खींचकर कहीं भी रख सकते हैं।</string>
+    <string name="privacy_title">ध्यान दें</string>
+    <string name="privacy_text">अंग्रेज़ी से हिंदी का अनुवाद और ऐप की अपनी आवाज़, दोनों फ़ोन के अंदर ही चलते हैं। स्क्रीन का लिखा हुआ कहीं नहीं भेजा जाता। सिर्फ़ तब इंटरनेट इस्तेमाल होता है जब आप नीचे दी गई "इंटरनेट से मदद" चालू करें और कोई दूसरी भाषा चुनें; तब वह लिखा हुआ Google Translate को जाता है।</string>
+    <string name="offline_title">ऑफलाइन अनुवाद और आवाज़</string>
+    <string name="offline_badge">ऑफलाइन</string>
+    <string name="offline_desc">अंग्रेज़ी → हिंदी अनुवाद फ़ोन पर ही होता है, बिना इंटरनेट के। WhatsApp, Gmail, SMS, सब पढ़ता है।</string>
+    <string name="voice_title">आवाज़</string>
+    <string name="pick_voice">आवाज़ चुनें</string>
+    <string name="online_title">दूसरी भाषाओं के लिए इंटरनेट से मदद</string>
+    <string name="online_desc">बंद रहने पर ऐप पूरी तरह ऑफलाइन रहता है। चालू करने पर हिंदी के अलावा दूसरी भाषाओं का अनुवाद इंटरनेट से होगा।</string>
+    <string name="need_a11y">पहले Accessibility में "स्क्रीन अनुवादक" चालू करें</string>
+    <string name="pick_lang">भाषा चुनें</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="test_voice">आवाज़ जाँचें</string>
+    <string name="test_voice_text">नमस्ते! मैं आपकी स्क्रीन पढ़कर सुनाऊँगा।</string>
+
+    <string name="a11y_label">स्क्रीन अनुवादक</string>
+    <string name="a11y_desc">स्क्रीन पर लिखा टेक्स्ट पढ़कर, आपकी चुनी हुई भाषा में अनुवाद करके बोलता है। यह सिर्फ़ तब पढ़ता है जब आप गोले में "बोलो" दबाते हैं।</string>
+
+    <string name="act_speak">बोलो</string>
+    <string name="act_pause">रोको</string>
+    <string name="act_resume">जारी</string>
+    <string name="act_replay">फिर से</string>
+    <string name="act_lang">भाषा</string>
+    <string name="act_close">बंद</string>
+
+    <string name="status_reading">स्क्रीन पढ़ रहा हूँ…</string>
+    <string name="status_translating">अनुवाद हो रहा है…</string>
+    <string name="status_loading_model">अनुवाद तैयार हो रहा है… (पहली बार कुछ सेकंड)</string>
+    <string name="status_speaking">बोल रहा हूँ…</string>
+    <string name="status_paused">रुका हुआ है</string>
+    <string name="status_no_text">स्क्रीन पर पढ़ने लायक कुछ नहीं मिला</string>
+    <string name="err_net">कुछ हिस्सों का अनुवाद नहीं हो पाया। इंटरनेट चालू है?</string>
+    <string name="err_offline_engine">फ़ोन पर अनुवाद शुरू नहीं हो पाया। Android System WebView को Play Store से अपडेट करके फिर कोशिश करें।</string>
+    <string name="note_need_online">ऑफलाइन सिर्फ़ अंग्रेज़ी → हिंदी होता है। इस भाषा के लिए ऐप में "इंटरनेट से मदद" चालू करें।</string>
+    <string name="err_app_voice">ऐप की अपनी आवाज़ इस फ़ोन पर नहीं चल पाई, इसलिए फ़ोन की आवाज़ इस्तेमाल हो रही है।</string>
+    <string-array name="voice_names">
+        <item>असली जैसी आवाज़ · महिला (ऑफलाइन)</item>
+        <item>असली जैसी आवाज़ · पुरुष (ऑफलाइन)</item>
+        <item>हल्की आवाज़ · पुरुष (ऑफलाइन, पुराने फ़ोन के लिए)</item>
+        <item>हल्की आवाज़ · महिला (ऑफलाइन, पुराने फ़ोन के लिए)</item>
+        <item>फ़ोन की आवाज़ (Google / फ़ोन का Text-to-speech)</item>
+    </string-array>
+    <string name="voice_tip">"असली जैसी आवाज़" ऐप के अंदर रखा न्यूरल वॉइस मॉडल है। यह हिंदी, अंग्रेज़ी, स्पैनिश और फ़्रेंच बोलती है, बाकी भाषाएँ हल्की आवाज़ में बोली जाती हैं। एक और अच्छा विकल्प फ़ोन की आवाज़ है: Settings › Text-to-speech › Google की सेटिंग › Install voice data में हिंदी आवाज़ एक बार डाउनलोड कर लें, फिर वह भी बिना इंटरनेट चलती है।</string>
+    <string name="status_loading_voice">आवाज़ तैयार हो रही है… (पहली बार कुछ सेकंड)</string>
+    <string name="err_natural_voice">असली जैसी आवाज़ इस फ़ोन पर नहीं चल पाई, इसलिए हल्की आवाज़ इस्तेमाल हो रही है।</string>
+    <string name="err_tts">फ़ोन की बोलने वाली आवाज़ (Text-to-speech) नहीं मिली</string>
+    <string name="err_voice_missing">%1$s की आवाज़ फ़ोन में नहीं है। Settings › Text-to-speech में जाकर डाउनलोड करें।</string>
+    <!-- Voice assistant (v4) -->
+    <string name="act_mic">असिस्टेंट: बोलकर कहें</string>
+    <string name="voice_listening">सुन रहा हूँ… बोलिए</string>
+    <string name="voice_thinking">समझ रहा हूँ…</string>
+    <string name="voice_hint">जैसे: \"यूट्यूब खोलो\", \"व्हाट्सएप में राहुल खोलो\", \"नीचे करो\", \"वापस जाओ\", \"इसे पढ़ो\"</string>
+    <string name="voice_hint_yes">\"हाँ\" या \"नहीं\" बोलिए</string>
+    <string name="voice_confirm_hint">पक्का करने के लिए साफ़ बोलें, जैसे \"हाँ भेजो\" या \"हाँ पक्का\"। रद्द करने के लिए \"नहीं\" बोलें।</string>
+    <string name="voice_yes_press">हाँ, दबाओ</string>
+    <string name="voice_again">फिर से बोलें</string>
+    <string name="voice_cancel">बंद करें</string>
+    <string name="voice_need_mic">बोलकर कमांड देने के लिए माइक की अनुमति दें</string>
+    <string name="voice_mic_denied">माइक की अनुमति नहीं मिली</string>
+    <string name="voice_mic_denied_help">ऐप की जानकारी › Permissions › Microphone में जाकर \"Allow\" चुनें।</string>
+    <string name="voice_err_no_service">इस फ़ोन में बोली पहचानने वाली सर्विस नहीं मिली। Play Store से \"Google\" ऐप इंस्टॉल या अपडेट करें।</string>
+    <string name="voice_err_busy">माइक अभी किसी और ऐप के पास है। थोड़ी देर बाद फिर से बोलें।</string>
+    <string name="voice_err_audio">माइक से आवाज़ नहीं आई। फिर से बोलें।</string>
+    <string name="voice_err_offline">बिना इंटरनेट हिंदी पहचान अभी फ़ोन में नहीं है।</string>
+    <string name="voice_offline_help">एक बार इंटरनेट चालू करके डाउनलोड करें: Google ऐप › Settings › Voice › Offline speech recognition › हिंदी (भारत)। या ऐप में \"ऑफलाइन हिंदी पहचान\" बटन दबाएँ।</string>
+
+    <string name="as_not_heard">कुछ सुनाई नहीं दिया। फिर से बोलें।</string>
+    <string name="as_not_understood">\"%1$s\" समझ नहीं आया। जैसे \"यूट्यूब खोलो\" बोलें।</string>
+    <string name="as_cancelled">ठीक है, रद्द कर दिया</string>
+    <string name="as_say_clear_yes">\"%1$s\" दबाने के लिए साफ़ बोलें: \"हाँ भेजो\" या \"हाँ पक्का\"</string>
+    <string name="as_nothing_pending">पक्का करने के लिए अभी कुछ नहीं है</string>
+    <string name="as_typed">लिख दिया: %1$s</string>
+    <string name="as_no_box">लिखने का बॉक्स नहीं मिला। पहले बॉक्स पर टैप करें।</string>
+    <string name="as_typing">लिख रहा हूँ…</string>
+    <string name="as_stopped">रोक दिया</string>
+    <string name="as_back">वापस जा रहा हूँ</string>
+    <string name="as_home">होम स्क्रीन पर जा रहा हूँ</string>
+    <string name="as_recents">हाल के ऐप दिखा रहा हूँ</string>
+    <string name="as_notifications">नोटिफ़िकेशन खोल रहा हूँ</string>
+    <string name="as_scroll_down">नीचे कर रहा हूँ</string>
+    <string name="as_scroll_up">ऊपर कर रहा हूँ</string>
+    <string name="as_torch_on">टॉर्च चालू</string>
+    <string name="as_torch_off">टॉर्च बंद</string>
+    <string name="as_torch_fail">टॉर्च नहीं चल पाई</string>
+    <string name="as_did_you_mean">क्या आपका मतलब \"%1$s\" है?</string>
+    <string name="as_app_not_found">\"%1$s\" नाम का ऐप नहीं मिला</string>
+    <string name="as_opening">%1$s खोल रहा हूँ</string>
+    <string name="as_opening_say">%1$s खोल रहा हूँ</string>
+    <string name="as_open_failed">%1$s नहीं खुल पाया</string>
+    <string name="as_need_a11y">स्क्रीन चलाने के लिए पहले ऐप में \"शुरू करें\" दबाकर Accessibility चालू करें।</string>
+    <string name="as_opening_item_n">खोल रहा हूँ…</string>
+    <string name="as_finding">\"%1$s\" ढूँढ रहा हूँ…</string>
+    <string name="as_no_list">स्क्रीन पर कोई सूची नहीं मिली</string>
+    <string name="as_not_on_screen">\"%1$s\" स्क्रीन पर नहीं मिला</string>
+    <string name="as_opened">खोला: %1$s</string>
+    <string name="as_risky_item">\"%1$s\" से कुछ भेजा या मिटाया जा सकता है, इसलिए मैंने नहीं दबाया। दबाना हो तो \"%1$s दबाओ\" बोलें।</string>
+    <string name="as_confirm_q">\"%1$s\" दबाऊँ? पक्का करने के लिए \"हाँ भेजो\" बोलें।</string>
+    <string name="as_pressing">\"%1$s\" दबा रहा हूँ</string>
+    <string name="as_press_failed">\"%1$s\" दब नहीं पाया</string>
+    <string name="as_pressed">\"%1$s\" दबा दिया</string>
+
+    <string name="asst_title">बोलकर चलाने वाला असिस्टेंट</string>
+    <string name="asst_desc">गोले में \"असिस्टेंट\" दबाएँ या गोले को देर तक दबाएँ, फिर बोलें। कुछ उदाहरण:\n• \"यूट्यूब खोलो\", \"व्हाट्सएप ओपन कर\"\n• \"व्हाट्सएप में राहुल खोलो\", \"दूसरा मैसेज खोलकर पढ़ो\"\n• \"नीचे करो\", \"ऊपर करो\", \"वापस जाओ\", \"होम\"\n• \"सर्च दबाओ\", \"लिखो कल मिलते हैं\", \"इसे पढ़ो\"\n• \"कितने बजे हैं\", \"बैटरी कितनी है\", \"आवाज़ बढ़ाओ\", \"धीरे बोलो\", \"फिर से पढ़ो\", \"शेयर करो\"\nभेजने, मिटाने या पैसे वाले बटन से पहले असिस्टेंट पूछेगा। तब \"हाँ भेजो\" बोलने पर ही दबाएगा।</string>
+    <string name="asst_mic_ok">माइक की अनुमति मिली हुई है</string>
+    <string name="asst_mic_need">माइक की अनुमति चाहिए</string>
+    <string name="asst_mic_btn">अनुमति दें</string>
+    <string name="asst_offline_btn">ऑफलाइन हिंदी पहचान</string>
+    <string name="asst_try_btn">आज़माएँ</string>
+    <string name="asst_apps">फ़ोन में %1$d ऐप मिले, नाम लेकर कोई भी खोल सकते हैं</string>
+    <string name="asst_offline_title">बिना इंटरनेट हिंदी पहचान</string>
+    <string name="asst_offline_msg">बिना इंटरनेट बोली पहचानने के लिए फ़ोन में हिंदी का पैक एक बार डाउनलोड करना होता है (लगभग 50–80 MB, इंटरनेट चालू रखें):\n\n1. Google ऐप खोलें › ऊपर अपनी फ़ोटो › Settings › Voice\n2. Offline speech recognition › All › हिंदी (भारत) › Download\n\nकुछ फ़ोन पर यह Settings › System › Languages › On-device speech recognition में होता है। डाउनलोड के बाद असिस्टेंट इंटरनेट के बिना भी सुनेगा।</string>
+    <string name="asst_offline_started">फ़ोन से हिंदी पैक डाउनलोड करने को कहा है। अगर कोई स्क्रीन न खुले तो ऊपर के स्टेप करें।</string>
+    <string name="voice_tip_lite">यह हल्का वर्शन है, इसमें \"असली जैसी आवाज़\" नहीं है। हल्की आवाज़ या फ़ोन की आवाज़ चुनें। असली जैसी आवाज़ के लिए पूरा वर्शन इंस्टॉल करें।</string>
+    <string name="how_5">असिस्टेंट: गोले को देर तक दबाएँ या गोले में \"असिस्टेंट\" दबाएँ, फिर \"यूट्यूब खोलो\" जैसा कुछ बोलें।</string>
+    <!-- v5 -->
+    <string-array name="speed_names">
+        <item>धीमी</item>
+        <item>सामान्य</item>
+        <item>तेज़</item>
+        <item>बहुत तेज़</item>
+    </string-array>
+    <string name="speed_label">बोलने की रफ़्तार: %1$s</string>
+    <string name="pick_speed">बोलने की रफ़्तार</string>
+    <string name="as_speed">अब %1$s रफ़्तार से बोलूँगा</string>
+    <string name="as_repeat">फिर से पढ़ रहा हूँ</string>
+    <string name="as_nothing_to_repeat">दोबारा पढ़ने को अभी कुछ नहीं है। \"इसे पढ़ो\" बोलें।</string>
+    <string name="as_nothing_to_copy">अभी कोई अनुवाद नहीं है। पहले \"इसे पढ़ो\" बोलें।</string>
+    <string name="as_copied">आखिरी अनुवाद कॉपी कर दिया</string>
+    <string name="as_share">किसके साथ शेयर करना है, चुनें</string>
+    <string name="as_share_failed">शेयर नहीं हो पाया</string>
+    <string name="share_title">अनुवाद शेयर करें</string>
+    <string name="as_not_on_this_phone">यह इस फ़ोन पर नहीं हो सकता</string>
+    <string name="as_screenshot">स्क्रीनशॉट ले रहा हूँ</string>
+    <string name="as_lock">फ़ोन लॉक कर रहा हूँ</string>
+    <string name="as_time">अभी %1$s के %2$d बजकर %3$d मिनट हुए हैं</string>
+    <string name="as_time_exact">अभी %1$s के %2$d बजे हैं</string>
+    <string name="as_date">आज %1$s, %2$d %3$s %4$d है</string>
+    <string name="as_battery">बैटरी %1$d प्रतिशत है</string>
+    <string name="as_battery_charging">बैटरी %1$d प्रतिशत है और चार्ज हो रही है</string>
+    <string name="as_battery_unknown">बैटरी का पता नहीं चल पाया</string>
+    <string name="as_volume_up">आवाज़ बढ़ा दी, अब %1$d प्रतिशत</string>
+    <string name="as_volume_down">आवाज़ कम कर दी, अब %1$d प्रतिशत</string>
+    <string name="as_volume_fail">आवाज़ नहीं बदल पाई</string>
+    <string name="as_help">मैं ये कर सकता हूँ:\n• ऐप खोलना: \"यूट्यूब खोलो\"\n• चैट खोलना: \"व्हाट्सएप में राहुल खोलो\"\n• पढ़ना: \"इसे पढ़ो\", \"फिर से पढ़ो\"\n• चलाना: \"नीचे करो\", \"वापस जाओ\", \"सर्च दबाओ\", \"लिखो …\"\n• \"कितने बजे हैं\", \"बैटरी कितनी है\", \"आवाज़ बढ़ाओ\", \"धीरे बोलो\"\n• \"कॉपी करो\", \"शेयर करो\", \"स्क्रीनशॉट लो\", \"फ़ोन लॉक करो\"</string>
+
+    <string name="history_title">पिछले अनुवाद</string>
+    <string name="history_empty">अभी कुछ नहीं। जो भी पढ़कर सुनाया जाएगा, वह यहाँ फ़ोन में ही सेव रहेगा।</string>
+    <string name="history_count">%1$d अनुवाद सेव हैं · आखिरी: %2$s</string>
+    <string name="history_copy">कॉपी करें</string>
+    <string name="history_share">शेयर करें</string>
+    <string name="history_listen">फिर से सुनें</string>
+    <string name="history_clear">सब मिटाएँ</string>
+    <string name="history_cleared">पिछले अनुवाद मिटा दिए</string>
+    <string name="history_close">बंद करें</string>
+    <string name="copied">कॉपी हो गया</string>
+    <string name="learned_clear">सिखाए हुए ऐप नाम भूलें (%1$d)</string>
+    <string name="learned_cleared">सिखाए हुए नाम भुला दिए</string>
+    <string name="asst_learn_note">असिस्टेंट किसी ऐप का नाम न पहचाने और पूछे \"क्या आपका मतलब …?\", तो \"हाँ\" बोलें। अगली बार वह नाम सीधे वही ऐप खोलेगा।</string>
+</resources>
