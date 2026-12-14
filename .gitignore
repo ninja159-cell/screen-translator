@@ -12,3 +12,6 @@ local.properties
 *.pem
 *.p12
 .env
+
+# Ready-to-install light APK is kept in apk/
+!apk/*.apk
